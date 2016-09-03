@@ -1,0 +1,3 @@
+Welcome to the **somebits** wiki!
+
+This area is for experimental coding stuff...
